@@ -35,6 +35,8 @@ You are a Commander. Your robots follow you, and more are built at every Forge y
 | **Right click** | Send your army to a spot |
 | **Mouse wheel**, **+ / −** | Zoom in and out; zoom all the way out for the map |
 | **Z** | Switch between close and wide |
+| **Q** / **E** | Turn the view a quarter turn left or right (or the TURN buttons at the top) |
+| **R** | Turn the view back to the start |
 | **Tab** or **M** | Map |
 
 ### Upgrades, defenses and teleport
